@@ -1,0 +1,1 @@
+- 2020-05-04: Fix typo in docstring
